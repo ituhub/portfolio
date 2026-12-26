@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Umair Ali — AI/ML & Data Engineer</title>
-<meta name="description" content="AI/ML & Data Engineer in Copenhagen building production ML systems. Two live GCP platforms: Nordic energy price forecasting and SaaS trading analytics. 7- and 6-model neural ensembles, bitemporal pipelines, automated MLOps.">
+<title>Umair Ali | AI/ML Engineer — Production ML &amp; LLM Evaluation</title>
+<meta name="description" content="AI/ML Engineer in Copenhagen with experience building production machine-learning systems and evaluating LLMs. Python, model validation, MLOps, GCP Cloud Run and AI quality assessment.">
 <link rel="canonical" href="https://ituhub.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ituhub.github.io/portfolio/">
-<meta property="og:title" content="Umair Ali — AI/ML & Data Engineer">
+<meta property="og:title" content="Umair Ali — AI/ML Engineer | Production ML & LLM Evaluation">
 <meta property="og:description" content="Two ML platforms in production on Google Cloud. Nordic energy price forecasting and SaaS trading analytics — built and operated end to end.">
 <meta property="og:image" content="https://ituhub.github.io/portfolio/assets/og-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Umair Ali — AI/ML & Data Engineer">
+<meta name="twitter:title" content="Umair Ali — AI/ML Engineer | Production ML & LLM Evaluation">
 <meta name="twitter:description" content="Two ML platforms in production on Google Cloud, built and operated end to end.">
 <meta name="twitter:image" content="https://ituhub.github.io/portfolio/assets/og-preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -207,6 +207,31 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
   .fade-up { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+.stack-intro { max-width: 720px; margin: 10px 0 28px; }
+
+.evaluation-section { background:#F1F6FA; }
+.evaluation-intro { max-width:760px; margin:12px 0 28px; }
+.evaluation-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:24px; }
+.evaluation-card { background:#fff; border:1px solid #DFE8F0; border-radius:10px; padding:22px; }
+.evaluation-card h3 { margin-bottom:8px; }
+.evaluation-card p { font-size:.86rem; line-height:1.65; }
+.proof-list { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.proof-tag { border:1px solid #D7E2EA; border-radius:999px; padding:5px 10px; color:#38536A; background:#fff; font-size:.76rem; font-weight:600; }
+@media(max-width:768px){.evaluation-grid{grid-template-columns:1fr;}}
+
+/* EDUCATION & CERTIFICATIONS */
+.education-section { background: #fff; }
+.education-intro { max-width: 720px; margin: 10px 0 28px; }
+.education-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+.education-card { background: #F8FAFC; border: 1px solid #E4EBF2; border-radius: 10px; padding: 20px; min-height: 150px; }
+.education-card h3 { font-size: .94rem; margin: 8px 0 6px; }
+.education-card p { color: #6A8299; font-size: .82rem; }
+.education-type { color: #1E88E5; font-size: .68rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.education-year { display: inline-block; margin-top: 12px; color: #8296A8; font-size: .75rem; font-weight: 600; }
+.education-primary { border-top: 3px solid #1E88E5; }
+@media (max-width: 850px) { .education-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .education-grid { grid-template-columns: 1fr; } }
+
 </style>
 </head>
 <body>
@@ -217,9 +242,9 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#gcp">Data Eng</a></li>
+      
       <li><a href="#stack">Stack</a></li>
-      <li><a href="#certs">Certs</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -227,12 +252,12 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
 
 <section class="hero">
   <div class="container">
-    <div class="hero-eyebrow">AI/ML &amp; Data Engineer &bull; Copenhagen, Denmark</div>
-    <h1>Two ML platforms <em>in production</em>.<br>One person built and runs both.</h1>
+    <div class="hero-eyebrow">AI/ML Engineer &bull; Copenhagen, Denmark</div>
+    <h1>I build production <em>machine-learning systems</em> and evaluate AI quality.</h1>
     <p class="hero-sub">
-      Nordic day-ahead electricity price forecasting, and a trading analytics SaaS with paying
-      subscribers. I own both end to end &mdash; ingestion, features, models, cloud infrastructure,
-      monitoring, and the product wrapped around them.
+      AI/ML Engineer based in Copenhagen, Denmark. I develop and operate machine-learning applications
+      and assess AI model outputs through structured evaluation. My work focuses on Python, model
+      development, validation, deployment and monitoring, with hands-on experience in LLM and coding-agent evaluation.
     </p>
     <div class="hero-caps">
       <div class="hero-cap">
@@ -240,7 +265,7 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
         <p>From architecture design to a containerised service on Cloud Run that runs unattended for weeks.</p>
       </div>
       <div class="hero-cap">
-        <h3>Build the pipeline underneath</h3>
+        <h3>Build reliable ML pipelines</h3>
         <p>Live feeds, quality gates, deduplication, retention, and storage designed so a backtest cannot cheat.</p>
       </div>
       <div class="hero-cap">
@@ -260,18 +285,18 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
 <section id="about">
   <div class="container">
     <div class="section-label">About</div>
-    <h2>Full-Stack AI, Solo-Built at Scale</h2>
+    <h2>AI/ML Engineering for Production Systems</h2>
     <div class="about-grid fade-up">
       <div class="about-text">
-        <p>I'm an <strong>AI/ML &amp; Data Engineer</strong> based in Copenhagen with 3+ years of hands-on experience building production-grade machine learning systems and data platforms. I don't just train models — I design, build, deploy, and monitor the entire infrastructure that keeps them running reliably in production.</p>
-        <p>My two flagship platforms — <strong>MarketLens</strong> (SaaS trading analytics) and <strong>EnergyLens</strong> (Nordic energy forecasting) — are both live in production on GCP Cloud Run, orchestrating neural ensembles across fully automated pipelines. I recently completed a <strong>six-stage GCP data engineering build</strong> covering BigQuery, PostgreSQL, Pub/Sub + Beam, Airflow, dbt, and PySpark — all on real production data.</p>
+        <p>I'm an <strong>AI/ML Engineer</strong> based in Copenhagen with 3+ years of hands-on experience building production-grade machine learning systems and data platforms. I don't just train models — I design, build, deploy, and monitor the entire infrastructure that keeps them running reliably in production.</p>
+        <p>My two flagship platforms — <strong>MarketLens</strong> (SaaS trading analytics) and <strong>EnergyLens</strong> (Nordic energy forecasting) — are both live in production on GCP Cloud Run, orchestrating neural ensembles across fully automated pipelines. I focus on production machine learning, model validation, deployment and monitoring, supported by practical data and API engineering.</p>
         <p><strong>Stanford-trained in ML</strong>, certified by AWS and Google, with domain expertise in financial data, energy markets, time series forecasting, and real-time systems. Fluent in Danish, English, and Urdu.</p>
       </div>
       <div class="about-highlights">
-        <div class="highlight-card"><div class="icon" style="background:#EBF5FB;">&#9881;</div><h3>Automation-First</h3><p>Every pipeline is designed to run without me. Zero manual steps from data to delivery.</p></div>
-        <div class="highlight-card"><div class="icon" style="background:#F3E5F5;">&#9733;</div><h3>Full Ownership</h3><p>I architect models, build infra, deploy to prod, and monitor in real time. End to end.</p></div>
-        <div class="highlight-card"><div class="icon" style="background:#E8F5E9;">&#9878;</div><h3>Production-Grade</h3><p>Docker on Cloud Run, CI/CD, drift detection, self-healing recovery. Not notebooks.</p></div>
-        <div class="highlight-card"><div class="icon" style="background:#FFF3E0;">&#9880;</div><h3>Data Engineering</h3><p>BigQuery, dbt, PySpark, Airflow, Beam, Pub/Sub — the full modern data stack.</p></div>
+        <div class="highlight-card"><div class="icon" style="background:#EBF5FB;">&#9881;</div><h3>Automation-First</h3><p>Pipelines are designed for reliable, repeatable execution, from data ingestion through model delivery.</p></div>
+        <div class="highlight-card"><div class="icon" style="background:#F3E5F5;">&#9733;</div><h3>End-to-End Delivery</h3><p>I contribute across model development, infrastructure, deployment and production monitoring.</p></div>
+        <div class="highlight-card"><div class="icon" style="background:#E8F5E9;">&#9878;</div><h3>Production-Grade</h3><p>Docker on Cloud Run, CI/CD and model monitoring. Beyond notebooks.</p></div>
+        <div class="highlight-card"><div class="icon" style="background:#FFF3E0;">&#9880;</div><h3>Data Engineering &amp; Analytics</h3><p>PostgreSQL, Firestore, DuckDB and dbt for application data and analytics.</p></div>
       </div>
     </div>
     <figure class="demo demo-light" id="architecture-reel">
@@ -281,6 +306,43 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
       </video>
       <figcaption>How both platforms are built &mdash; architecture, data pipelines, MLOps, and one bug traced from symptom to decision (2:06)</figcaption>
     </figure>
+  </div>
+</section>
+
+
+<section id="evaluation" class="evaluation-section">
+  <div class="container">
+    <div class="section-label">AI Evaluation &amp; Quality Assurance</div>
+    <h2>Evaluating AI outputs with structured criteria</h2>
+    <p class="evaluation-intro">
+      Freelance AI training and evaluation experience through Outlier, Alignerr and Centific.
+      Tasks have included LLM and multimodal annotation, search quality rating, transcription
+      comparisons, video tagging, Danish map checks and coding-agent evaluation.
+    </p>
+    <div class="evaluation-grid">
+      <article class="evaluation-card">
+        <h3>LLM response assessment</h3>
+        <p>Evaluate generated responses for instruction following, relevance, factual accuracy,
+        completeness and clarity using task-specific guidelines.</p>
+      </article>
+      <article class="evaluation-card">
+        <h3>Coding-agent evaluation</h3>
+        <p>Compare AI coding agents on practical software tasks and assess the quality and
+        correctness of their proposed solutions.</p>
+      </article>
+      <article class="evaluation-card">
+        <h3>Search &amp; multimodal quality</h3>
+        <p>Experience with search quality rating, transcription, text-to-speech comparisons,
+        video tagging and functional testing.</p>
+      </article>
+    </div>
+    <div class="proof-list">
+      <span class="proof-tag">LLM output rating</span>
+      <span class="proof-tag">RLHF tasks</span>
+      <span class="proof-tag">Search quality</span>
+      <span class="proof-tag">Coding-agent evaluation</span>
+      <span class="proof-tag">Functional testing</span>
+    </div>
   </div>
 </section>
 
@@ -317,12 +379,9 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
       <div class="pipeline-step step-deliver"><div class="step-name">Automated Delivery</div><div class="step-detail">Telegram &bull; API &bull; Dashboard</div></div>
     </div>
     <div class="feature-grid fade-up">
-      <div class="feature-card"><h3>Self-Healing MLOps</h3><p>Scheduled GPU retraining on Kaggle, GCS model versioning and webhook-driven hot-reload. Zero-downtime deployments with no redeploy.</p></div>
       <div class="feature-card"><h3>SHAP Explainability</h3><p>Per-prediction feature importance analysis for model transparency and compliance. Every output is interpretable and auditable.</p></div>
       <div class="feature-card"><h3>Risk Controls</h3><p>Fixed-fractional position sizing, volatility-scaled stops, graduated profit targets and max drawdown limits per asset class.</p></div>
-      <div class="feature-card"><h3>Automated Billing</h3><p>Stripe integration with 3 subscription tiers, Firebase Auth, per-user Firestore data isolation. Event-driven, fully automated.</p></div>
       <div class="feature-card"><h3>dbt Data Pipelines</h3><p>dbt Core transformation layer with 22 automated tests across 1,718 predictions, 461 execution records, 252 drift logs, 242 equity snapshots.</p></div>
-      <div class="feature-card"><h3>RAG Chatbot</h3><p>Gemini embeddings (768-dim), Firestore cosine KNN vector search, LLM generation over 29-document knowledge base for intelligent Q&amp;A.</p></div>
     </div>
 
     <hr class="project-divider">
@@ -343,12 +402,12 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
       </video>
       <figcaption>Platform walkthrough &mdash; ingestion, feature pipeline, forecast, explainability and accuracy tracking (1:06)</figcaption>
     </figure>
-    <p class="project-desc">A live forecasting platform for Nordic power markets (DK1/DK2). Built with <strong>bitemporal data pipelines</strong> for point-in-time replay, a <strong>6-model neural ensemble</strong> for 24-hour-ahead price prediction, and a <strong>5-gate signal quality framework</strong> with SHAP explainability and forecast accuracy tracking. Ingests Nord Pool spot prices, Open-Meteo weather data and ENTSO-E generation data on an automated six-hourly schedule, with <strong>568,681 generation records</strong> backfilled across DK1 and DK2 to train on a full year of wind, solar and thermal output.</p>
+    <p class="project-desc">A forecasting platform for Nordic power markets (DK1/DK2). It combines electricity-market, weather and generation data to support short-term price forecasting. The platform includes feature engineering, model evaluation, signal-quality checks and explainability using SHAP.</p>
     <div class="pipeline-label">EnergyLens Architecture</div>
     <div class="pipeline fade-up">
-      <div class="pipeline-step step-ingest"><div class="step-name">Nord Pool · ENTSO-E · Weather</div><div class="step-detail">Bitemporal ingestion</div></div>
+      <div class="pipeline-step step-ingest"><div class="step-name">Nord Pool · ENTSO-E · Weather</div><div class="step-detail">Market and external data ingestion</div></div>
       <div class="pipeline-arrow">&rarr;</div>
-      <div class="pipeline-step step-feature"><div class="step-name">Feature Pipeline</div><div class="step-detail">110+ engineered features</div></div>
+      <div class="pipeline-step step-feature"><div class="step-name">Feature Pipeline</div><div class="step-detail">Feature engineering</div></div>
       <div class="pipeline-arrow">&rarr;</div>
       <div class="pipeline-step step-model"><div class="step-name">6-Model Ensemble</div><div class="step-detail">CNN-LSTM &bull; TCN &bull; N-BEATS</div></div>
       <div class="pipeline-arrow">&rarr;</div>
@@ -361,13 +420,10 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
       <figcaption>Explainability tab &mdash; price-lag features drive 81% of prediction power, calendar encodings 14%</figcaption>
     </figure>
     <div class="feature-grid fade-up">
-      <div class="feature-card"><h3>Bitemporal Pipeline</h3><p>valid_time and knowledge_time columns enable point-in-time historical replay. Forward-fill non-price features, temporal advancement, absolute-mode clamping.</p></div>
       <div class="feature-card"><h3>SHAP Explainability</h3><p>Grouped feature importance analysis (temporal, weather, price history) providing transparent, auditable rationale for each forecast cycle.</p></div>
       <div class="feature-card"><h3>Accuracy Tracking</h3><p>Automated engine comparing predictions against actuals with per-model MAE/RMSE breakdown, historical trends, and directional accuracy metrics.</p></div>
-      <div class="feature-card"><h3>Generation Features</h3><p>568,681 ENTSO-E records across DK1/DK2 drive wind, solar and total-output features &mdash; lags, rolling means, volatility and price-per-MW ratios.</p></div>
       <div class="feature-card"><h3>Zero-Touch Refresh</h3><p>Cloud Scheduler triggers ingestion, feature build and forecast every six hours. Retrained models hot-reload from GCS without a redeploy.</p></div>
       <div class="feature-card"><h3>Ensemble Weighting</h3><p>Model outputs blended by inverse-MSE weighting derived from walk-forward cross-validation &mdash; no single point of model failure.</p></div>
-      <div class="feature-card"><h3>Honest Monitoring</h3><p>12,000+ forecasts logged and scored against actuals across 24/48/72h horizons. Systematic bias in the tracker is what triggers retraining.</p></div>
       <div class="feature-card"><h3>Lean Ops</h3><p>React 18 + Vite dashboard on a FastAPI backend with 15+ REST endpoints, containerised on Cloud Run and running inside the GCP free tier.</p></div>
       <div class="feature-card"><h3>Signal Quality Gate</h3><p>Five gates &mdash; confidence band, model consensus, data freshness, forecast stability and volatility &mdash; block low-trust forecasts before publication.</p></div>
     </div>
@@ -375,122 +431,140 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
 </section>
 
 <!-- GCP DE PRACTICE -->
-<section id="gcp" class="gcp-section">
-  <div class="container">
-    <div class="section-label">Data Engineering</div>
-    <h2>Production Data Engineering on GCP</h2>
-    <p style="font-size:0.95rem;margin-bottom:8px;">Six-stage pipeline build on real production data from EnergyLens and MarketLens, executed end to end in GCP Cloud Shell.</p>
-    <div class="gcp-grid fade-up">
-      <div class="gcp-card" style="border-left-color:#4285F4;"><div class="step-num" style="color:#4285F4;">Step 1</div><h3>BigQuery</h3><p>13 analytical queries across 3,895 records — window functions, CTEs, partitioned tables, cross-dataset joins.</p></div>
-      <div class="gcp-card" style="border-left-color:#34A853;"><div class="step-num" style="color:#34A853;">Step 2</div><h3>PostgreSQL</h3><p>Docker-hosted with 8 tables, 3 schemas, triggers, views, and referential integrity on production data.</p></div>
-      <div class="gcp-card" style="border-left-color:#EA4335;"><div class="step-num" style="color:#EA4335;">Step 3</div><h3>Pub/Sub + Beam</h3><p>3-branch streaming pipeline with real-time anomaly detection, windowed aggregations, dead-letter queues.</p></div>
-      <div class="gcp-card" style="border-left-color:#FBBC04;"><div class="step-num" style="color:#FBBC04;">Step 4</div><h3>Apache Airflow</h3><p>7-task DAG, BranchPythonOperator quality gate, 30-min cron, 16 successful runs, 0 failures.</p></div>
-      <div class="gcp-card" style="border-left-color:#FF6D00;"><div class="step-num" style="color:#FF6D00;">Step 5</div><h3>dbt on BigQuery</h3><p>7 models (staging/intermediate/marts), 29/29 tests, SCD2 snapshot, source freshness monitoring.</p></div>
-      <div class="gcp-card" style="border-left-color:#AB47BC;"><div class="step-num" style="color:#AB47BC;">Step 6</div><h3>PySpark</h3><p>75 engineered features across 4 datasets, UDF regime classification, window functions, Parquet outputs, interactive dashboard.</p></div>
-    </div>
 
-    <div class="shot-grid fade-up">
-      <figure class="shot shot-light">
-        <img src="assets/airflow-runs.jpg" alt="Airflow Runs tab showing 16 scheduled and manual pipeline runs, all successful" loading="lazy">
-        <figcaption>Airflow &mdash; 16 runs, 0 failures, full audit trail with duration and DAG version</figcaption>
-      </figure>
-      <figure class="shot shot-light">
-        <img src="assets/airflow-dag-graph.jpg" alt="Airflow DAG graph: two parallel ingestion tasks into validation, then a branching quality gate" loading="lazy">
-        <figcaption>Parallel ingestion &rarr; validation &rarr; BranchPythonOperator quality gate &rarr; forecast</figcaption>
-      </figure>
-      <figure class="shot shot-light">
-        <img src="assets/pyspark-energy-features.jpg" alt="PySpark dashboard showing 603 spot price records transformed into 39 engineered feature columns" loading="lazy">
-        <figcaption>PySpark &mdash; rolling averages, hourly distributions and cyclical encodings on Nordic spot prices</figcaption>
-      </figure>
-      <figure class="shot shot-light">
-        <img src="assets/pyspark-regimes.jpg" alt="PySpark regime analysis classifying hours into high, moderate and low volatility" loading="lazy">
-        <figcaption>Custom UDF classifying every hour by volatility regime &mdash; 366 high, 134 moderate, 102 low</figcaption>
-      </figure>
-      <figure class="shot shot-light">
-        <img src="assets/pyspark-signals.jpg" alt="PySpark signals dashboard: 2,025 trading signals across 19 instruments with 23 feature columns" loading="lazy">
-        <figcaption>2,025 signals across 19 instruments, described by 23 engineered feature columns</figcaption>
-      </figure>
-      <figure class="shot shot-light">
-        <img src="assets/pyspark-equity.jpg" alt="PySpark portfolio equity analysis with drawdown and rolling Sharpe ratio charts" loading="lazy">
-        <figcaption>823 equity snapshots with drawdown-from-high-water-mark and rolling Sharpe, in window functions</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
 
 <section id="stack">
   <div class="container">
-    <div class="section-label">Technical Expertise</div>
-    <h2>Tech Stack</h2>
-    <div class="fade-up">
-    <div class="tech-group"><div class="tech-group-label">AI / Machine Learning</div><div class="tech-pills">
-      <span class="tech-pill" style="background:#FFF3E0;color:#E65100;">TensorFlow</span>
-      <span class="tech-pill" style="background:#FFEBEE;color:#C62828;">PyTorch</span>
-      <span class="tech-pill" style="background:#FFF8E1;color:#F57F17;">Scikit-learn</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">XGBoost</span>
-      <span class="tech-pill" style="background:#E8F5E9;color:#2E7D32;">LightGBM</span>
-      <span class="tech-pill" style="background:#EDE7F6;color:#4527A0;">SHAP</span>
-      <span class="tech-pill" style="background:#E1F5FE;color:#0277BD;">MLflow</span>
-      <span class="tech-pill" style="background:#E0F7FA;color:#00838F;">Optuna</span>
-    </div></div>
-    <div class="tech-group"><div class="tech-group-label">Deep Learning Architectures</div><div class="tech-pills">
-      <span class="tech-pill" style="background:#F3E5F5;color:#6A1B9A;">Transformers</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">CNN-LSTM-Attention</span>
-      <span class="tech-pill" style="background:#E0F7FA;color:#00838F;">TCN</span>
-      <span class="tech-pill" style="background:#E8F5E9;color:#2E7D32;">N-BEATS</span>
-      <span class="tech-pill" style="background:#EDE7F6;color:#4527A0;">Enhanced Informer</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Encoder-Decoder</span>
-    </div></div>
-    <div class="tech-group"><div class="tech-group-label">Data Engineering</div><div class="tech-pills">
-      <span class="tech-pill" style="background:#FBE9E7;color:#D84315;">dbt Core</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">BigQuery</span>
-      <span class="tech-pill" style="background:#F3E5F5;color:#6A1B9A;">PySpark</span>
-      <span class="tech-pill" style="background:#FBBC04;color:#5D4037;">Apache Airflow</span>
-      <span class="tech-pill" style="background:#E8F5E9;color:#2E7D32;">Apache Beam</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Pub/Sub</span>
-      <span class="tech-pill" style="background:#FFF8E1;color:#F57F17;">Firestore</span>
-      <span class="tech-pill" style="background:#FFF8E1;color:#F57F17;">DuckDB</span>
-      <span class="tech-pill" style="background:#EDE7F6;color:#311B92;">PostgreSQL</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Parquet</span>
-    </div></div>
-    <div class="tech-group"><div class="tech-group-label">Cloud &amp; Infrastructure</div><div class="tech-pills">
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">GCP Cloud Run</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Cloud Storage</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Cloud Scheduler</span>
-      <span class="tech-pill" style="background:#FFF3E0;color:#E65100;">AWS</span>
-      <span class="tech-pill" style="background:#ECEFF1;color:#37474F;">Docker</span>
-      <span class="tech-pill" style="background:#E8F5E9;color:#2E7D32;">CI/CD</span>
-      <span class="tech-pill" style="background:#ECEFF1;color:#37474F;">Git</span>
-      <span class="tech-pill" style="background:#FBE9E7;color:#BF360C;">Firebase</span>
-    </div></div>
-    <div class="tech-group"><div class="tech-group-label">Automation &amp; APIs</div><div class="tech-pills">
-      <span class="tech-pill" style="background:#E8F5E9;color:#00695C;">FastAPI</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">Asyncio</span>
-      <span class="tech-pill" style="background:#FFF3E0;color:#E65100;">WebSocket</span>
-      <span class="tech-pill" style="background:#F3E5F5;color:#6A1B9A;">Webhooks</span>
-      <span class="tech-pill" style="background:#E3F2FD;color:#1565C0;">React</span>
-      <span class="tech-pill" style="background:#FFEBEE;color:#C62828;">Stripe</span>
-      <span class="tech-pill" style="background:#E8F5E9;color:#2E7D32;">Telegram Bot</span>
-      <span class="tech-pill" style="background:#E1F5FE;color:#0277BD;">Streamlit</span>
-    </div></div>
+    <div class="section-label">Technical Skills</div>
+    <h2>Focused technical toolkit</h2>
+    <p class="stack-intro">A practical set of tools used across my machine-learning products, evaluation work and production deployments.</p>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Programming</div>
+      <div class="tech-pills">
+        <span class="tech-pill">Python</span><span class="tech-pill">SQL</span>
+        <span class="tech-pill">JavaScript</span><span class="tech-pill">FastAPI</span>
+        <span class="tech-pill">React</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Machine Learning</div>
+      <div class="tech-pills">
+        <span class="tech-pill">PyTorch</span><span class="tech-pill">TensorFlow</span>
+        <span class="tech-pill">Scikit-learn</span><span class="tech-pill">XGBoost</span>
+        <span class="tech-pill">Pandas</span><span class="tech-pill">Time-series forecasting</span>
+        <span class="tech-pill">Ensemble models</span><span class="tech-pill">SHAP</span>
+        <span class="tech-pill">Optuna</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">AI Evaluation &amp; Quality Assurance</div>
+      <div class="tech-pills">
+        <span class="tech-pill">LLM output rating</span><span class="tech-pill">RLHF tasks</span>
+        <span class="tech-pill">Search quality rating</span><span class="tech-pill">Coding-agent evaluation</span>
+        <span class="tech-pill">Functional testing</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Data &amp; APIs</div>
+      <div class="tech-pills">
+        <span class="tech-pill">PostgreSQL</span><span class="tech-pill">Firestore</span>
+        <span class="tech-pill">Google Cloud Storage</span><span class="tech-pill">dbt</span>
+        <span class="tech-pill">DuckDB</span><span class="tech-pill">REST APIs</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Cloud &amp; MLOps</div>
+      <div class="tech-pills">
+        <span class="tech-pill">GCP Cloud Run</span><span class="tech-pill">Cloud Scheduler</span>
+        <span class="tech-pill">Artifact Registry</span><span class="tech-pill">Docker</span>
+        <span class="tech-pill">GitHub Actions</span><span class="tech-pill">Drift monitoring</span>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="certs" style="background:#fff;">
+
+<section id="education" class="education-section">
   <div class="container">
-    <div class="section-label">Credentials</div>
-    <h2>Education &amp; Certifications</h2>
-    <div class="certs-grid fade-up">
-      <div class="cert-card" style="border-top:3px solid #FF9800;"><h3>AWS Cloud Practitioner</h3><div class="issuer">Amazon Web Services</div><div class="year">2024</div></div>
-      <div class="cert-card" style="border-top:3px solid #4285F4;"><h3>Advanced Data Analytics</h3><div class="issuer">Google</div><div class="year">2023</div></div>
-      <div class="cert-card" style="border-top:3px solid #7C4DFF;"><h3>ML Specialization</h3><div class="issuer">Stanford / DeepLearning.AI</div><div class="year">2023</div></div>
-      <div class="cert-card" style="border-top:3px solid #43A047;"><h3>AI in Project Management</h3><div class="issuer">Copenhagen Business School</div><div class="year">2022</div></div>
-      <div class="cert-card" style="border-top:3px solid #00838F;"><h3>Financial Operations</h3><div class="issuer">Niels Brock Copenhagen</div><div class="year">2020</div></div>
-      <div class="cert-card" style="border-top:3px solid #EA4335;"><h3>GCP Data Engineering</h3><div class="issuer">Self-directed build</div><div class="year">2026</div></div>
+    <div class="section-label">Education &amp; Credentials</div>
+    <h2>Education and certifications</h2>
+    <p class="education-intro">
+      Formal education and professional credentials relevant to machine learning, AI evaluation,
+      software quality and technical practice.
+    </p>
+
+    <div class="education-grid">
+      <article class="education-card education-primary">
+        <div class="education-type">Education</div>
+        <h3>High School Diploma — Commerce</h3>
+        <p>Shiblee College of Commerce</p>
+        <span class="education-year">2008</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">AI Training, Evaluation &amp; Testing</div>
+        <h3>Certified AI Training Fundamentals</h3>
+        <p>aitrainer.work</p>
+        <span class="education-year">2026</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">AI Training, Evaluation &amp; Testing</div>
+        <h3>Search Quality Rater Qualification</h3>
+        <p>RWS TrainAI · Danish / English</p>
+        <span class="education-year">2026</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">AI Training, Evaluation &amp; Testing</div>
+        <h3>Functional Testing Certification</h3>
+        <p>Tester Work · Global App Testing</p>
+        <span class="education-year">2026 · ID: TW-FT-2026-4074</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">Technical &amp; Professional</div>
+        <h3>Advanced Data Analytics Professional Certificate</h3>
+        <p>Google / Coursera</p>
+        <span class="education-year">2024</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">Technical &amp; Professional</div>
+        <h3>AWS Cloud Practitioner</h3>
+        <p>Amazon Web Services</p>
+        <span class="education-year">2024</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">Technical &amp; Professional</div>
+        <h3>Machine Learning Specialization</h3>
+        <p>Stanford / Coursera</p>
+        <span class="education-year">2023</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">Technical &amp; Professional</div>
+        <h3>AI in Project Management</h3>
+        <p>Itucation, Copenhagen</p>
+        <span class="education-year">2022</span>
+      </article>
+
+      <article class="education-card">
+        <div class="education-type">Technical &amp; Professional</div>
+        <h3>Financial Operations Certificate</h3>
+        <p>Niels Brock Copenhagen</p>
+        <span class="education-year">2020</span>
+      </article>
     </div>
   </div>
 </section>
+
 
 <section>
   <div class="container">
@@ -498,8 +572,8 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
     <h2>How I Work</h2>
     <div class="approach-grid fade-up">
       <div class="approach-card"><h3>Automation-First</h3><p>Every pipeline I build is designed to run without me. From data ingestion to model retraining to delivery, I eliminate manual steps systematically.</p></div>
-      <div class="approach-card"><h3>Full-Stack Ownership</h3><p>I don't hand off. I architect the models, build the infrastructure, deploy to production, and monitor in real time. Two live platforms prove I can do it all solo, at production scale.</p></div>
-      <div class="approach-card"><h3>Production Over Prototypes</h3><p>Jupyter notebooks are for exploration. I ship Docker containers on Cloud Run with CI/CD, drift detection, and self-healing recovery. If it can't survive a weekend without me, it's not production.</p></div>
+      <div class="approach-card"><h3>Full-Stack Ownership</h3><p>I don't hand off. I architect the models, build the infrastructure, deploy to production, and monitor in real time. Two live platforms demonstrate practical experience delivering and operating production ML applications.</p></div>
+      <div class="approach-card"><h3>Production Over Prototypes</h3><p>Jupyter notebooks are for exploration. I focus on deploying and operating ML applications with Docker, Cloud Run, CI/CD and model monitoring.</p></div>
     </div>
   </div>
 </section>
@@ -507,7 +581,7 @@ footer { background: #0A1929; text-align: center; padding: 24px 0; font-size: 0.
 <section id="contact" class="cta-section">
   <div class="container">
     <div class="section-label" style="color:#00BCD4;">Let's Connect</div>
-    <h2>Open to AI/ML, Data Engineering &amp; ML Platform Roles</h2>
+    <h2>Open to AI/ML Engineering &amp; LLM Evaluation Opportunities</h2>
     <p>Copenhagen-based &bull; Open to remote &amp; relocation &bull; Danish, English, Urdu</p>
     <div class="cta-links">
       <a href="mailto:malik.ali642@gmail.com" class="cta-email">
